@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* Estructura de archivos */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Configuración de entorno */
+    "module": "commonjs",
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "types": ["node"],
+
+    /* Salida */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Reglas de chequeo */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Opciones generales */
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
+}
